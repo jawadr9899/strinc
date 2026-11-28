@@ -1,7 +1,5 @@
-# Agin
 
-## Overview
-Agin is a comprehensive string manipulation library for the C programming language. It provides a dynamic string structure and a wide variety of functions to simplify text processing tasks. C developers can use Agin for memory management and utility functions that expand upon the standard library.
+strinc is a string library written in c for c, you will find all the general string methods in it!
 
 ## Features
 The library includes numerous functions for string manipulation. Core capabilities include:
